@@ -8,3 +8,5 @@ coverage/
 !.env.example
 .git_corrupt_backup_*
 firebase-applet-config.json
+uploads/
+
